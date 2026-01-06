@@ -6,6 +6,7 @@ import { ArrowRight } from "lucide-react";
 
 interface BeforeAfterSliderProps {
     className?: string;
+    
 }
 
 export default function BeforeAfterSlider({ className = "" }: BeforeAfterSliderProps) {
